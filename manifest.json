@@ -1,0 +1,11 @@
+{
+  "name": "Paintanimate-3.0",
+  "short_name": "Paintanimate",
+  "description": "2D Animation, Rigging, Effects, Camera & Audio Studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d12",
+  "theme_color": "#151821"
+}
